@@ -103,7 +103,7 @@ def parse_schedule(pdf_path: str, group_name: str, source_url: str) -> dict:
             for line_words in lines_by_y:
                 line_text = " ".join(w["text"] for w in line_words)
                 for m in group_pattern.finditer(line_text):
-[29.12.2026 14:36] I hate all people: code = m.group(0)
+code = m.group(0)
                     if code not in detected_groups:
                         detected_groups.append(code)
                     if norm_code(code) == target:
