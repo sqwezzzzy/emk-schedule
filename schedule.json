@@ -1,0 +1,6 @@
+{
+  "group": "ВЕБ-612К",
+  "updated_at": "2026-12-29T09:11:40.931305Z",
+  "note": "Укажи SCHEDULE_PDF_URL в script.py или в Secrets репозитория",
+  "lessons": []
+}
