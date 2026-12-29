@@ -177,5 +177,5 @@ def main():
     print(f"Сохранено пар: {len(data['lessons'])}")
 
 
-if name == "main":
+if __name__ == "__main__":
     main()
