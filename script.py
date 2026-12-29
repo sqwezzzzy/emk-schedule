@@ -1,4 +1,4 @@
-[29.12.2026 14:36] I hate all people: import json
+import json
 import os
 import re
 from datetime import datetime, timedelta
