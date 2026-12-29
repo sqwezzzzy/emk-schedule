@@ -1,5 +1,5 @@
 // Расписание звонков ГАПОУ СО «ЕМК» — 1 курс
-const SCHEDULE = [
+const SCHEDULE = "https://github.com/sqwezzzzy/emk-schedule/blob/main/schedule.json" [
   { label: "СЕЙЧАС ПАРА", slot: "I пара",      title: "I пара",      start: "08:00", end: "09:30" },
   { label: "ПЕРЕРЫВ",     slot: null,          title: "Перемена",    start: "09:30", end: "09:40" },
   { label: "СЕЙЧАС ПАРА", slot: "II пара (1)", title: "II пара (1)", start: "09:40", end: "10:25" },
