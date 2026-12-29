@@ -12,7 +12,7 @@ OUTPUT_FILE = "schedule.json"
 LOCAL_PDF = "temp_schedule.pdf"
 
 # Страница с расписанием (можно переопределить через GitHub Secrets: SCHEDULE_PAGE_URL)
-PAGE_URL = os.environ.get("SCHEDULE_PAGE_URL", "https://xn--d1abafrgaft.xn--p1ai/pages/raspisanie.php")
+PAGE_URL = os.environ.get("SCHEDULE_PAGE_URL", "http://xn--d1abafrgaft.xn--p1ai/pages/raspisanie.php")
 # Резервная прямая ссылка на PDF, если парсинг страницы не сработал
 FALLBACK_PDF_URL = os.environ.get("SCHEDULE_PDF_URL", "")
 
